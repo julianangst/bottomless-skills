@@ -1,0 +1,10 @@
+{
+  "name": "bestellliste-nach-lieferant",
+  "version": "1.0.0",
+  "description": "Sie tragen Bestellpositionen mit Lieferant, Artikel, Menge und Einheit ein. Sie bekommen je Lieferant die Summen je Artikel mit Rechenweg und die Zeilen, die nicht summiert werden können.",
+  "author": {
+    "name": "Julian Angst (Bottomless)"
+  },
+  "homepage": "https://botforge-5lo1.onrender.com/beispiele/bestellliste-nach-lieferant?utm_source=github&utm_campaign=gh-marketplace",
+  "license": "CC-BY-NC-4.0"
+}

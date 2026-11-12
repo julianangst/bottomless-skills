@@ -1,0 +1,10 @@
+{
+  "name": "adressliste-luecken-pruefen",
+  "version": "1.0.0",
+  "description": "Sie fügen Ihre Adressliste ein. Sie bekommen die Einträge mit einer leeren Angabe (Name, Straße, Postleitzahl oder Ort), wörtlich aus Ihrer Zeile, und die Zahl der vollständigen Einträge.",
+  "author": {
+    "name": "Julian Angst (Bottomless)"
+  },
+  "homepage": "https://botforge-5lo1.onrender.com/beispiele/adressliste-luecken-pruefen?utm_source=github&utm_campaign=gh-marketplace",
+  "license": "CC-BY-NC-4.0"
+}

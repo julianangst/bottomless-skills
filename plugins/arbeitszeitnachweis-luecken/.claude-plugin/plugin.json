@@ -1,0 +1,10 @@
+{
+  "name": "arbeitszeitnachweis-luecken",
+  "version": "1.0.0",
+  "description": "Sie geben die erwarteten Tage und Ihre Einträge mit Beginn, Ende und Pause ein. Sie bekommen fehlende Tage, Einträge ohne erwarteten Tag, Doppelungen und die Dauer je Eintrag mit offen gezeigtem Rechenweg.",
+  "author": {
+    "name": "Julian Angst (Bottomless)"
+  },
+  "homepage": "https://botforge-5lo1.onrender.com/beispiele/arbeitszeitnachweis-luecken?utm_source=github&utm_campaign=gh-marketplace",
+  "license": "CC-BY-NC-4.0"
+}

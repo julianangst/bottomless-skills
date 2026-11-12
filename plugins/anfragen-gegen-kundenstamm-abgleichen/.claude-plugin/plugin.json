@@ -1,0 +1,10 @@
+{
+  "name": "anfragen-gegen-kundenstamm-abgleichen",
+  "version": "1.0.0",
+  "description": "Sie fügen Ihren Kundenstamm und die Absender der Anfragen ein. Sie sehen je Anfrage den Kunden bei wörtlichem Treffer, die mehrdeutigen Fälle und die Anfragen ohne Eintrag.",
+  "author": {
+    "name": "Julian Angst (Bottomless)"
+  },
+  "homepage": "https://botforge-5lo1.onrender.com/beispiele/anfragen-gegen-kundenstamm-abgleichen?utm_source=github&utm_campaign=gh-marketplace",
+  "license": "CC-BY-NC-4.0"
+}

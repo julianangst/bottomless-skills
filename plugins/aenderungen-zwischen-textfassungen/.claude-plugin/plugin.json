@@ -1,0 +1,10 @@
+{
+  "name": "aenderungen-zwischen-textfassungen",
+  "version": "1.0.0",
+  "description": "Sie fügen die alte und die neue Fassung eines Textes ein, eine Zeile je Absatz. Sie bekommen unveränderte, verschobene und geänderte Zeilen sowie Zeilen, die nur in einer Fassung stehen, mit beiden Wortlauten.",
+  "author": {
+    "name": "Julian Angst (Bottomless)"
+  },
+  "homepage": "https://botforge-5lo1.onrender.com/beispiele/aenderungen-zwischen-textfassungen?utm_source=github&utm_campaign=gh-marketplace",
+  "license": "CC-BY-NC-4.0"
+}

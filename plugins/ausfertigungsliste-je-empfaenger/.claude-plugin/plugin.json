@@ -1,0 +1,10 @@
+{
+  "name": "ausfertigungsliste-je-empfaenger",
+  "version": "1.0.0",
+  "description": "Sie nennen das Dokument und die Stellen mit Anzahl. Sie bekommen die Anzahl je Stelle, die Gesamtzahl mit ausgeschriebener Summe und die Zeilen, die nicht eingerechnet sind.",
+  "author": {
+    "name": "Julian Angst (Bottomless)"
+  },
+  "homepage": "https://botforge-5lo1.onrender.com/beispiele/ausfertigungsliste-je-empfaenger?utm_source=github&utm_campaign=gh-marketplace",
+  "license": "CC-BY-NC-4.0"
+}

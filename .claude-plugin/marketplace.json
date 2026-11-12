@@ -36,6 +36,56 @@
       "name": "cve-triage",
       "source": "./plugins/cve-triage",
       "description": "You paste a CVE report and your stack. You get back whether it affects you — in one sentence, not security jargon."
+    },
+    {
+      "name": "ablagekonvention-dateinamen",
+      "source": "./plugins/ablagekonvention-dateinamen",
+      "description": "Sie beschreiben Ihre Ablageregel in Bausteinen und fügen Ihre Dateinamen ein. Sie bekommen das Konventionsblatt, die passenden und abweichenden Dateinamen und doppelte Namen."
+    },
+    {
+      "name": "adressliste-luecken-pruefen",
+      "source": "./plugins/adressliste-luecken-pruefen",
+      "description": "Sie fügen Ihre Adressliste ein. Sie bekommen die Einträge mit einer leeren Angabe (Name, Straße, Postleitzahl oder Ort), wörtlich aus Ihrer Zeile, und die Zahl der vollständigen Einträge."
+    },
+    {
+      "name": "aenderungen-zwischen-textfassungen",
+      "source": "./plugins/aenderungen-zwischen-textfassungen",
+      "description": "Sie fügen die alte und die neue Fassung eines Textes ein, eine Zeile je Absatz. Sie bekommen unveränderte, verschobene und geänderte Zeilen sowie Zeilen, die nur in einer Fassung stehen, mit beiden Wortlauten."
+    },
+    {
+      "name": "anfragen-gegen-kundenstamm-abgleichen",
+      "source": "./plugins/anfragen-gegen-kundenstamm-abgleichen",
+      "description": "Sie fügen Ihren Kundenstamm und die Absender der Anfragen ein. Sie sehen je Anfrage den Kunden bei wörtlichem Treffer, die mehrdeutigen Fälle und die Anfragen ohne Eintrag."
+    },
+    {
+      "name": "arbeitszeitnachweis-luecken",
+      "source": "./plugins/arbeitszeitnachweis-luecken",
+      "description": "Sie geben die erwarteten Tage und Ihre Einträge mit Beginn, Ende und Pause ein. Sie bekommen fehlende Tage, Einträge ohne erwarteten Tag, Doppelungen und die Dauer je Eintrag mit offen gezeigtem Rechenweg."
+    },
+    {
+      "name": "auftragsbestaetigung-aus-bestellangaben",
+      "source": "./plugins/auftragsbestaetigung-aus-bestellangaben",
+      "description": "Sie fügen die Bestellangaben und Ihre eigenen Angaben ein. Sie bekommen einen Bestätigungs-Entwurf nur aus diesen Angaben und eine Liste der fehlenden Angaben, Zeile für Zeile."
+    },
+    {
+      "name": "ausfertigungsliste-je-empfaenger",
+      "source": "./plugins/ausfertigungsliste-je-empfaenger",
+      "description": "Sie nennen das Dokument und die Stellen mit Anzahl. Sie bekommen die Anzahl je Stelle, die Gesamtzahl mit ausgeschriebener Summe und die Zeilen, die nicht eingerechnet sind."
+    },
+    {
+      "name": "besprechungskosten-aus-stundensaetzen",
+      "source": "./plugins/besprechungskosten-aus-stundensaetzen",
+      "description": "Sie nennen Rollen mit Anzahl und Stundensatz sowie die Dauer. Sie bekommen die Kosten je Rolle und die Summe mit Rechenweg."
+    },
+    {
+      "name": "bestellliste-nach-lieferant",
+      "source": "./plugins/bestellliste-nach-lieferant",
+      "description": "Sie tragen Bestellpositionen mit Lieferant, Artikel, Menge und Einheit ein. Sie bekommen je Lieferant die Summen je Artikel mit Rechenweg und die Zeilen, die nicht summiert werden können."
+    },
+    {
+      "name": "besucheranmeldung-besucherliste",
+      "source": "./plugins/besucheranmeldung-besucherliste",
+      "description": "Sie fügen Ihre Besuchsanmeldungen ein. Sie bekommen die vollständigen Anmeldungen als Besucherliste, die Lücken je Anmeldung und doppelte Anmeldungen, jeweils wörtlich."
     }
   ]
 }

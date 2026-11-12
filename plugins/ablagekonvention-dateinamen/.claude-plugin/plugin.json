@@ -1,0 +1,10 @@
+{
+  "name": "ablagekonvention-dateinamen",
+  "version": "1.0.0",
+  "description": "Sie beschreiben Ihre Ablageregel in Bausteinen und fügen Ihre Dateinamen ein. Sie bekommen das Konventionsblatt, die passenden und abweichenden Dateinamen und doppelte Namen.",
+  "author": {
+    "name": "Julian Angst (Bottomless)"
+  },
+  "homepage": "https://botforge-5lo1.onrender.com/beispiele/ablagekonvention-dateinamen?utm_source=github&utm_campaign=gh-marketplace",
+  "license": "CC-BY-NC-4.0"
+}

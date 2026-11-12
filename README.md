@@ -46,3 +46,40 @@ a security audit or legal advice, and they are not affiliated with Anthropic.
 Julian Angst, Vienna, Austria · Imprint: https://botforge-5lo1.onrender.com/impressum · Privacy: https://botforge-5lo1.onrender.com/datenschutz
 
 Licence: [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) — free to use and adapt, not for resale.
+
+## 10 kostenlose Skills für Büroarbeit
+
+Zehn kostenlose Claude-Skills für Büroarbeit aus dem Katalog [Bottomless](https://botforge-5lo1.onrender.com/werkzeuge?utm_source=github&utm_campaign=gh-buero). Jeder Skill fragt zuerst die nötigen Angaben ab.
+
+### Installieren
+
+In Claude Code:
+
+```
+/plugin marketplace add julianangst/bottomless-skills
+```
+
+Dann je Skill, z. B.: `/plugin install ablagekonvention-dateinamen@bottomless`
+
+In claude.ai: die ZIP-Datei aus [`claude-ai-uploads/`](claude-ai-uploads/) unter Einstellungen → Fähigkeiten → Skills hochladen.
+
+### Die Skills
+
+| Skill | Was er tut | Werkzeugseite |
+|---|---|---|
+| Ablagekonvention für Dateinamen prüfen | Baut aus Ihren Ablageregeln ein Konventionsblatt und prüft Ihre Dateinamen. | [Seite](https://botforge-5lo1.onrender.com/beispiele/ablagekonvention-dateinamen?utm_source=github&utm_campaign=gh-buero) |
+| Adressliste auf Lücken prüfen | Findet Einträge Ihrer Adressliste mit fehlendem Namen, Straße, Postleitzahl oder Ort. | [Seite](https://botforge-5lo1.onrender.com/beispiele/adressliste-luecken-pruefen?utm_source=github&utm_campaign=gh-buero) |
+| Änderungen zwischen zwei Textfassungen | Zeigt unveränderte, verschobene und geänderte Absätze zwischen zwei Fassungen. | [Seite](https://botforge-5lo1.onrender.com/beispiele/aenderungen-zwischen-textfassungen?utm_source=github&utm_campaign=gh-buero) |
+| Anfragen gegen Kundenstamm abgleichen | Gleicht Anfragen mit Ihrem Kundenstamm ab und zeigt nur wörtliche Treffer. | [Seite](https://botforge-5lo1.onrender.com/beispiele/anfragen-gegen-kundenstamm-abgleichen?utm_source=github&utm_campaign=gh-buero) |
+| Arbeitszeitnachweis auf Lücken prüfen | Listet fehlende Tage und unvollständige Zeiteinträge in Ihrem Arbeitszeitnachweis. | [Seite](https://botforge-5lo1.onrender.com/beispiele/arbeitszeitnachweis-luecken?utm_source=github&utm_campaign=gh-buero) |
+| Auftragsbestätigung aus Bestellangaben | Erstellt einen Entwurf der Auftragsbestätigung nur aus den angegebenen Bestellangaben. | [Seite](https://botforge-5lo1.onrender.com/beispiele/auftragsbestaetigung-aus-bestellangaben?utm_source=github&utm_campaign=gh-buero) |
+| Ausfertigungen je Empfänger zählen | Rechnet die Anzahl der Ausfertigungen je Empfangsstelle und die Gesamtzahl aus. | [Seite](https://botforge-5lo1.onrender.com/beispiele/ausfertigungsliste-je-empfaenger?utm_source=github&utm_campaign=gh-buero) |
+| Besprechungskosten aus Stundensätzen | Rechnet die Kosten je Rolle und die Summe einer Besprechung aus Stundensätzen aus. | [Seite](https://botforge-5lo1.onrender.com/beispiele/besprechungskosten-aus-stundensaetzen?utm_source=github&utm_campaign=gh-buero) |
+| Bestellliste nach Lieferant | Ordnet Bestellpositionen je Lieferant und summiert Mengen je Artikel. | [Seite](https://botforge-5lo1.onrender.com/beispiele/bestellliste-nach-lieferant?utm_source=github&utm_campaign=gh-buero) |
+| Besucheranmeldung und Besucherliste | Macht aus Besuchsanmeldungen eine Besucherliste und zeigt fehlende Angaben je Anmeldung. | [Seite](https://botforge-5lo1.onrender.com/beispiele/besucheranmeldung-besucherliste?utm_source=github&utm_campaign=gh-buero) |
+
+Von KI erstellt und von einer zweiten KI geprüft. Noch nicht von einem Menschen an Echtfällen geprüft.
+
+Nicht mit Anthropic verbunden. Die Skills strukturieren und prüfen, was Sie eingeben; sie ersetzen keine Rechts-, Steuer- oder Fachberatung.
+
+Den ganzen Katalog finden Sie auf [botforge-5lo1.onrender.com/werkzeuge](https://botforge-5lo1.onrender.com/werkzeuge?utm_source=github&utm_campaign=gh-buero).

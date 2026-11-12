@@ -1,0 +1,10 @@
+{
+  "name": "besprechungskosten-aus-stundensaetzen",
+  "version": "1.0.0",
+  "description": "Sie nennen Rollen mit Anzahl und Stundensatz sowie die Dauer. Sie bekommen die Kosten je Rolle und die Summe mit Rechenweg.",
+  "author": {
+    "name": "Julian Angst (Bottomless)"
+  },
+  "homepage": "https://botforge-5lo1.onrender.com/beispiele/besprechungskosten-aus-stundensaetzen?utm_source=github&utm_campaign=gh-marketplace",
+  "license": "CC-BY-NC-4.0"
+}

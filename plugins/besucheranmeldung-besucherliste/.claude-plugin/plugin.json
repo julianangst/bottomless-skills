@@ -1,0 +1,10 @@
+{
+  "name": "besucheranmeldung-besucherliste",
+  "version": "1.0.0",
+  "description": "Sie fügen Ihre Besuchsanmeldungen ein. Sie bekommen die vollständigen Anmeldungen als Besucherliste, die Lücken je Anmeldung und doppelte Anmeldungen, jeweils wörtlich.",
+  "author": {
+    "name": "Julian Angst (Bottomless)"
+  },
+  "homepage": "https://botforge-5lo1.onrender.com/beispiele/besucheranmeldung-besucherliste?utm_source=github&utm_campaign=gh-marketplace",
+  "license": "CC-BY-NC-4.0"
+}

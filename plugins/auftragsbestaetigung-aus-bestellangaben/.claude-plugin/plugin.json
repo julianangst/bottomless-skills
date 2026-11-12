@@ -1,0 +1,10 @@
+{
+  "name": "auftragsbestaetigung-aus-bestellangaben",
+  "version": "1.0.0",
+  "description": "Sie fügen die Bestellangaben und Ihre eigenen Angaben ein. Sie bekommen einen Bestätigungs-Entwurf nur aus diesen Angaben und eine Liste der fehlenden Angaben, Zeile für Zeile.",
+  "author": {
+    "name": "Julian Angst (Bottomless)"
+  },
+  "homepage": "https://botforge-5lo1.onrender.com/beispiele/auftragsbestaetigung-aus-bestellangaben?utm_source=github&utm_campaign=gh-marketplace",
+  "license": "CC-BY-NC-4.0"
+}
