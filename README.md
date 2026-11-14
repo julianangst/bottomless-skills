@@ -35,6 +35,7 @@ Claude plan, one-time payment, full source, no account:
 - **Paket Entwickler: Daten und Infrastruktur** — 9 tools, 99 € one-time: https://botforge-5lo1.onrender.com/beispiele/paket-fuer-entwickler-daten-und-infrastruktur?utm_source=github&utm_campaign=gh-marketplace (page in German)
 - **Paket IT-Sicherheit** — 10 tools, 99 € one-time: https://botforge-5lo1.onrender.com/beispiele/paket-fuer-it-sicherheit?utm_source=github&utm_campaign=gh-marketplace (page in German)
 - All tools: https://botforge-5lo1.onrender.com/en/werkzeuge?utm_source=github&utm_campaign=gh-marketplace
+- **How these skills are built and checked:** Claude Code workshop template (CLAUDE.md, implementer and reviewer agents, skill scaffold with lint, acceptance script), 79 € one-time: https://botforge-5lo1.onrender.com/werkstatt-vorlage?utm_source=github&utm_campaign=gh-werkstatt (page in German)
 
 ## Limits
 
@@ -83,3 +84,5 @@ Von KI erstellt und von einer zweiten KI geprüft. Noch nicht von einem Menschen
 Nicht mit Anthropic verbunden. Die Skills strukturieren und prüfen, was Sie eingeben; sie ersetzen keine Rechts-, Steuer- oder Fachberatung.
 
 Den ganzen Katalog finden Sie auf [botforge-5lo1.onrender.com/werkzeuge](https://botforge-5lo1.onrender.com/werkzeuge?utm_source=github&utm_campaign=gh-buero).
+
+Wie diese Skills gebaut und geprüft werden: [Claude-Code-Werkstatt (Vorlage, 79 €)](https://botforge-5lo1.onrender.com/werkstatt-vorlage?utm_source=github&utm_campaign=gh-werkstatt)
